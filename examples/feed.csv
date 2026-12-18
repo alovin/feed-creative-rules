@@ -1,0 +1,4 @@
+id,title,price,sale_price,currency,category,brand,stock,image_url,sale_start,sale_end
+SKU-100,Noise-Cancelling Headphones 2026,199.00,129.00,EUR,electronics,Acme,42,https://example.com/img/headphones.jpg,2026-12-15,2026-12-26
+SKU-200,Trail Running Shoes,49.90,,CHF,shoes,Acme,7,https://example.com/img/shoes.jpg,,
+SKU-300,Espresso Machine,899.00,719.20,USD,kitchen,BrewCo,0,https://example.com/img/espresso.jpg,2026-12-01,2026-12-31
